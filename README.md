@@ -1,12 +1,14 @@
-# Mystic - Terms of Service
+# Mystic - Legal Documents
 
-Static HTML pages for Mystic app Terms of Service in English and Spanish.
+Static HTML pages for Mystic app legal documents (Terms of Service & Privacy Policy) in English and Spanish.
 
 ## Pages
 
-- `index.html` - Language selector landing page
+- `index.html` - Document and language selector landing page
 - `terms-en.html` - Terms of Service in English
 - `terms-es.html` - Terms of Service in Spanish
+- `privacy-en.html` - Privacy Policy in English
+- `privacy-es.html` - Privacy Policy in Spanish
 
 ## Deploy to Vercel
 
@@ -44,11 +46,29 @@ git commit -m "Initial commit: Terms of Service pages"
 ## URLs
 
 After deployment, your pages will be available at:
-- `https://your-domain.vercel.app/` - Language selector
-- `https://your-domain.vercel.app/terms-en.html` - English terms
-- `https://your-domain.vercel.app/terms-es.html` - Spanish terms
-- `https://your-domain.vercel.app/en` - Redirects to English (via vercel.json)
-- `https://your-domain.vercel.app/es` - Redirects to Spanish (via vercel.json)
+- `https://your-domain.vercel.app/` - Document and language selector
+
+**Terms of Service:**
+- `https://your-domain.vercel.app/terms-en.html` - English
+- `https://your-domain.vercel.app/terms-es.html` - Spanish
+- `https://your-domain.vercel.app/terms/en` - Redirects to English
+- `https://your-domain.vercel.app/terms/es` - Redirects to Spanish
+
+**Privacy Policy:**
+- `https://your-domain.vercel.app/privacy-en.html` - English
+- `https://your-domain.vercel.app/privacy-es.html` - Spanish
+- `https://your-domain.vercel.app/privacy/en` - Redirects to English
+- `https://your-domain.vercel.app/privacy/es` - Redirects to Spanish
+
+## Features
+
+- Bilingual support (English & Spanish)
+- Language switcher on each page
+- Cross-links between Terms and Privacy Policy
+- Mobile responsive design
+- Clean URLs with Vercel redirects
+- Modern gradient design
+- No dependencies - pure HTML/CSS
 
 ## Customization
 
@@ -56,5 +76,14 @@ Edit the HTML files directly to update:
 - Company information
 - Contact details
 - Specific terms and conditions
+- Third-party services mentioned
 - Last updated date
 - Colors and styling
+
+## App Store Requirements
+
+These pages fulfill App Store requirements for:
+- Terms of Service (Terms & Conditions)
+- Privacy Policy
+
+Both are required for app submission. Use the URLs provided after deployment in your App Store Connect settings.

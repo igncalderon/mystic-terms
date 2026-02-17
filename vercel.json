@@ -3,12 +3,20 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/en",
+      "source": "/terms/en",
       "destination": "/terms-en.html"
     },
     {
-      "source": "/es",
+      "source": "/terms/es",
       "destination": "/terms-es.html"
+    },
+    {
+      "source": "/privacy/en",
+      "destination": "/privacy-en.html"
+    },
+    {
+      "source": "/privacy/es",
+      "destination": "/privacy-es.html"
     }
   ]
 }
