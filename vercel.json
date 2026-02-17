@@ -1,0 +1,14 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/en",
+      "destination": "/terms-en.html"
+    },
+    {
+      "source": "/es",
+      "destination": "/terms-es.html"
+    }
+  ]
+}
